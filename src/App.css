@@ -14,6 +14,6 @@ body {
 /* Write your CSS code here */
 
 .container-border {
-  border: solid 2px #551e53;
-  
+  border: solid 5px #551e53;
+  border-radius: 15px;
 }
