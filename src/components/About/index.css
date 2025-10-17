@@ -1,0 +1,25 @@
+/* Write your CSS code here */
+/* Write your CSS code here */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+.heading {
+  color: #6d396b;
+  font-family: 'Roboto';
+  font-size: 40px;
+}
+
+.img {
+  width: 200px;
+}
+
+p {
+  font-family: 'Roboto';
+  color: #555555;
+  font-weight: 500;
+}
